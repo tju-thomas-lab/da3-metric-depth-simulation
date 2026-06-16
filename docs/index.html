@@ -1,0 +1,99 @@
+﻿<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Controlled synthetic experiments for evaluating calibrated depth, camera geometry, and small-motion measurement with Depth Anything style models.">
+  <title>DA3 Metric Depth Simulation Harness</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@400;600;700&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="site.css">
+</head>
+<body>
+  <div class="page">
+    <header class="hero">
+      <div>
+        <div class="brand">
+          <img class="logo" src="assets/tju-logo-j.svg" alt="Thomas Jefferson University">
+          <p class="tag">Metric depth validation</p>
+        </div>
+        <h1>Testing monocular depth response to millimeter motion</h1>
+        <p class="subtitle">Controlled synthetic experiments for evaluating calibrated depth, camera geometry, and small-motion measurement with Depth Anything style models.</p>
+        <div class="hero-meta">
+          <span>Thomas Lab showcase</span>
+          <span>GitHub: <a href="https://github.com/tju-thomas-lab/da3-metric-depth-simulation">da3-metric-depth-simulation</a></span>
+        </div>
+      </div>
+      <div class="hero-card">
+        <h3>Project at a glance</h3>
+        <div class="glance-grid">
+          <div class="glance-item"><span>Scene</span><strong>Synthetic</strong></div>
+          <div class="glance-item"><span>Target</span><strong>Cube phantom</strong></div>
+          <div class="glance-item"><span>Motion</span><strong>Millimeter scale</strong></div>
+          <div class="glance-item"><span>Outputs</span><strong>Depth + masks</strong></div>
+        </div>
+      </div>
+    </header>
+
+    <section class="metrics">
+      <div class="metric-card"><h4>Status</h4><p>Research showcase</p><p class="muted">Public code and documentation</p></div>
+      <div class="metric-card"><h4>Repository</h4><p><a href="https://github.com/tju-thomas-lab/da3-metric-depth-simulation">tju-thomas-lab/da3-metric-depth-simulation</a></p><p class="muted">GitHub Pages enabled</p></div>
+      <div class="metric-card"><h4>Use</h4><p>Research only</p><p class="muted">Not for clinical decision-making</p></div>
+    </section>
+
+    <section>
+      <div class="section-header">
+        <h2>What it does</h2>
+        <p>Core capabilities and public-facing scope.</p>
+      </div>
+      <div class="abstract-body">
+        <ul>
+          <li>Renders calibrated phantom scenes with exact ground-truth depth.</li>
+          <li>Writes RGB inputs, masks, normals, matrices, and debug panels.</li>
+          <li>Compares predicted depth response against known object motion.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section>
+      <div class="section-header">
+        <h2>Current outputs</h2>
+        <p>Representative artifacts produced by the current project state.</p>
+      </div>
+      <div class="abstract-body">
+        <ul>
+          <li>Cube motion sequences with exact per-pixel depth.</li>
+          <li>Motion response plots and calibration reports.</li>
+          <li>Lab reports for expanding toward breathing mesh motion.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section>
+      <div class="section-header">
+        <h2>Methods and limitations</h2>
+        <p>How to interpret this showcase.</p>
+      </div>
+      <div class="abstract-body">
+        <p>The harness starts with simple geometry to separate camera/rendering correctness from model behavior before adding harder patient-like scenes.</p>
+        <p><strong>Research only:</strong> this page describes experimental software and should not be used as a clinical system or medical device.</p>
+      </div>
+    </section>
+
+    <section class="next-steps">
+      <div class="section-header">
+        <h2>Next steps</h2>
+        <p>Near-term improvements for the public showcase.</p>
+      </div>
+      <div class="abstract-body">
+        <ul>
+          <li>Add public panels and plots.</li>
+          <li>Document a lightweight smoke test.</li>
+          <li>Extend from cube motion to respiratory mesh motion.</li>
+        </ul>
+      </div>
+    </section>
+  </div>
+</body>
+</html>
